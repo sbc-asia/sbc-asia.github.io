@@ -15,46 +15,38 @@
       "showFrom": "2027-01-30",
       "showUntil": "2027-02-08",
       "titleEn": "Holiday Notice",
-      "titleZh": "假期通知",
       "introEn": "The office hours of the SBC ASIA Singapore office on the dates below are as follows:",
-      "introZh": "駿業會計師事務所新加坡辦公室在下列日期之辦公時間如下：",
       "rows": [
-        {"holidayEn": "Chinese New Year", "holidayZh": "農曆新年 假期", "date": "2027/02/06 (Saturday)", "hoursEn": "Closed", "hoursZh": "休息"},
-        {"holidayEn": "Chinese New Year", "holidayZh": "農曆新年 假期", "date": "2027/02/07 (Sunday)", "hoursEn": "Closed", "hoursZh": "休息"},
-        {"holidayEn": "Chinese New Year (in lieu)", "holidayZh": "農曆新年 補假", "date": "2027/02/08 (Monday)", "hoursEn": "Closed", "hoursZh": "休息"}
+        {"holidayEn": "Chinese New Year", "date": "2027/02/06 (Saturday)", "hoursEn": "Closed"},
+        {"holidayEn": "Chinese New Year", "date": "2027/02/07 (Sunday)", "hoursEn": "Closed"},
+        {"holidayEn": "Chinese New Year (in lieu)", "date": "2027/02/08 (Monday)", "hoursEn": "Closed"}
       ]
     },
     {
       "showFrom": "2027-03-03",
       "showUntil": "2027-03-10",
       "titleEn": "Holiday Notice",
-      "titleZh": "假期通知",
       "introEn": "The office hours of the SBC ASIA Singapore office on the dates below are as follows:",
-      "introZh": "駿業會計師事務所新加坡辦公室在下列日期之辦公時間如下：",
       "rows": [
-        {"holidayEn": "Hari Raya Puasa", "holidayZh": "開齋節 假期", "date": "2027/03/10 (Wednesday)", "hoursEn": "Closed", "hoursZh": "休息"}
+        {"holidayEn": "Hari Raya Puasa", "date": "2027/03/10 (Wednesday)", "hoursEn": "Closed"}
       ]
     },
     {
       "showFrom": "2027-03-19",
       "showUntil": "2027-03-26",
       "titleEn": "Holiday Notice",
-      "titleZh": "假期通知",
       "introEn": "The office hours of the SBC ASIA Singapore office on the dates below are as follows:",
-      "introZh": "駿業會計師事務所新加坡辦公室在下列日期之辦公時間如下：",
       "rows": [
-        {"holidayEn": "Good Friday", "holidayZh": "耶穌受難日 假期", "date": "2027/03/26 (Friday)", "hoursEn": "Closed", "hoursZh": "休息"}
+        {"holidayEn": "Good Friday", "date": "2027/03/26 (Friday)", "hoursEn": "Closed"}
       ]
     },
     {
       "showFrom": "2027-04-24",
       "showUntil": "2027-05-01",
       "titleEn": "Holiday Notice",
-      "titleZh": "假期通知",
       "introEn": "The office hours of the SBC ASIA Singapore office on the dates below are as follows:",
-      "introZh": "駿業會計師事務所新加坡辦公室在下列日期之辦公時間如下：",
       "rows": [
-        {"holidayEn": "Labour Day", "holidayZh": "勞動節 假期", "date": "2027/05/01 (Saturday)", "hoursEn": "Closed", "hoursZh": "休息"}
+        {"holidayEn": "Labour Day", "date": "2027/05/01 (Saturday)", "hoursEn": "Closed"}
       ]
     },
     {
