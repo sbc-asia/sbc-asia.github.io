@@ -8,6 +8,7 @@
       "rows": [
         {"holidayEn": "Christmas Eve", "date": "2026/12/24 (Thursday)", "hoursEn": "Closed"},
         {"holidayEn": "Christmas Day", "date": "2026/12/25 (Friday)", "hoursEn": "Closed"},
+        {"holidayEn": "New Year's Eve", "date": "2026/12/31 (Thursday)", "hoursEn": "Half Day"},
         {"holidayEn": "New Year's Day", "date": "2027/01/01 (Friday)", "hoursEn": "Closed"}
       ]
     },
